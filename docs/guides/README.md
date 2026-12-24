@@ -14,7 +14,7 @@ This folder contains four coordinated documents derived from mining the deep-tur
 
 ## How these documents were produced
 
-- Based on direct reading of the [Data generator (Moehlis model)/](../../Data%20generator%20%28Moehlis%20model%29) MATLAB scripts, the [Neural networks models/](../../Neural%20networks%20models) Python/Keras scripts, and the reference paper in [docs/references/](../references/).
+- Based on direct reading of the [Data generator (Moehlis model)/](../../Data%20generator%20%28Moehlis%20model%29) MATLAB scripts, the [Neural networks models/](../../Neural%20networks%20models) Python/Keras scripts, and the reference paper cited in the main README.
 - Every claim is grounded in a concrete source path; unresolved facts are marked with `> TODO(doc-miner): ...`.
 
 ## Reading order suggestions

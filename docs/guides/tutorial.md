@@ -297,4 +297,4 @@ Pick one of the following extension points, grounded in the gaps identified whil
 - Deep source reading: [developer_guide.md](./developer_guide.md).
 - Task-oriented how-tos: [user_guide.md](./user_guide.md).
 - Structural map: [topology.md](./topology.md).
-- Canonical citation: full citation in [README.md § Scientific context](../../README.md#2-scientific-context); local copy in [docs/references/](../references/).
+- Canonical citation: full citation in [README.md § Scientific context](../../README.md#2-scientific-context).

@@ -306,4 +306,3 @@ pip install numpy scipy matplotlib keras tensorflow
 
 - Main paper: full citation in [README.md § Scientific context](../../README.md#2-scientific-context).
 - Underlying model: J. Moehlis, H. Faisst, B. Eckhardt, "A low-dimensional model for turbulent shear flows", *New J. Phys.* **6**, 56 (2004). DOI: [10.1088/1367-2630/6/1/056](https://doi.org/10.1088/1367-2630/6/1/056).
-- Local reference copy: [docs/references/Predictions of turbulent shear flows using deep neural networks/](../references/).

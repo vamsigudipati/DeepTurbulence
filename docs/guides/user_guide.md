@@ -256,4 +256,4 @@ python predict_using_lstm.py
 
 - Developer guide: [developer_guide.md](./developer_guide.md) — architecture, training-loop internals, and contribution SOPs.
 - Repository topology: [topology.md](./topology.md)
-- Main paper: full citation in [README.md § Scientific context](../../README.md#2-scientific-context); local copy in [docs/references/](../references/).
+- Main paper: full citation in [README.md § Scientific context](../../README.md#2-scientific-context).

@@ -22,7 +22,7 @@ The amplitudes evolve according to a coupled system of nine ODEs (implemented in
 
 $$L(f(\mathbf{x}); \boldsymbol{\psi}) = \frac{1}{2m} \sum_{j=1}^{m} \lVert \psi^j - f(\chi^j) \rVert^2.$$
 
-A full local copy of the paper (converted to Markdown) is available under [docs/references/](docs/references).
+The paper itself is not kept in this repository; use the links above.
 
 ## 3. Quick start
 
@@ -63,4 +63,3 @@ Start with the [Topology Map](docs/guides/topology.md) for a structural overview
 | [Data generator (Moehlis model)/](Data%20generator%20%28Moehlis%20model%29) | MATLAB scripts to generate and visualize training/test time series from the nine-equation model. |
 | [Neural networks models/](Neural%20networks%20models) | Python/Keras scripts to train MLP/LSTM predictors and run autoregressive predictions; pre-trained weights in `trained_nn_models/`. |
 | [docs/guides/](docs/guides) | Generated documentation (topology, developer guide, user guide, tutorial). |
-| [docs/references/](docs/references) | Local Markdown copy of the reference paper. |
